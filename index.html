@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AutoMatch · Подбор автомобиля</title>
+<link rel="stylesheet" href="/static/style.css">
+<header><div class="wrap bar"><strong><i>AM</i> AutoMatch</strong><nav><button id="all" class="on">Каталог</button><button id="fav">Избранное</button><button id="cmp">Сравнение</button></nav><a style="color:#b6fa61" href="/">Бюджет на год →</a></div></header>
+<main class="wrap"><div class="bar"><h1 id="heading">Подбор автомобиля</h1><input type="search" id="search" placeholder="Поиск по марке и модели" aria-label="Поиск по марке и модели"></div>
+<form id="assist"><b>✦ &nbsp;Помощник</b><input id="query" maxlength="350" placeholder="Например, экономичная машина для города" required aria-label="Пожелания"><button class="hot" id="send">Подобрать →</button></form>
+<p id="info" role="status"></p>
+<div class="layout"><aside><div class="bar"><b>Фильтры</b><button id="reset">Сбросить</button></div>
+<label>Бюджет до, ₽<input id="price" type="number" min="0" placeholder="Любой"></label>
+<label>Год от<input id="year" type="number" placeholder="Любой" min="1900"></label>
+<label>Мощность от, л.с.<input id="hp" type="number" min="0" placeholder="Любая"></label>
+<label>Привод<select id="drive"><option value="">Любой</option><option>Передний</option><option>Задний</option><option>Полный</option></select></label>
+<label>Расход до, л/100 км<input id="fuel" type="number" step="0.1" min="0" placeholder="Любой"></label></aside>
+<section><div class="bar"><b id="count"></b><select id="sort" aria-label="Сортировка"><option value="">По умолчанию</option><option value="price">Сначала дешевле</option><option value="fuel">По расходу</option><option value="hp">По мощности</option></select></div><div id="cards"></div></section></div>
+<footer>Демонстрационные цены и характеристики. Изображения созданы с помощью ИИ.</footer></main>
+<dialog id="modal"><div class="bar"><h2>Сравнение</h2><button id="close">Закрыть ×</button></div><div id="table"></div></dialog>
+<script src="/static/ui.js"></script></html>
+

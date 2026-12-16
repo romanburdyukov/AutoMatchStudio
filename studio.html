@@ -1,0 +1,22 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoMatch Studio · Бюджет на год</title>
+<link rel="stylesheet" href="/static/style.css">
+<style>
+a{color:#b6fa61;text-decoration:none}h1{font-size:clamp(28px,4vw,48px);margin-bottom:10px}
+form{margin:26px 0;align-items:end}label{flex:1;margin:0}form input{background:#10141b}
+#cards{margin-bottom:30px}.details{padding:20px}.details p{display:flex;justify-content:space-between}
+.details h3{font-size:21px}.details span{color:white}hr{border:none;border-top:1px solid #343943;margin:16px 0}
+output{display:block;color:#b6fa61;margin-top:12px}.over{color:#ffc19a}#summary{font-size:18px}
+@media(max-width:780px){form label{flex:1 1 190px}header strong{font-size:18px}}
+</style>
+<header><div class="wrap bar"><strong><i>AM</i> AutoMatch Studio</strong><a href="/catalog">Каталог и помощник →</a></div></header>
+<main class="wrap"><h1>Покупка и год за рулём</h1>
+<p>Сравните цену машины и затраты на топливо за 12 месяцев. Страховка, ремонт и налоги в расчёт не входят.</p>
+<form id="budget">
+<label>Общий бюджет, ₽<input name="limit" type="number" min="0" max="100000000" required value="2000000"></label>
+<label>Пробег за год, км<input name="km" type="number" min="0" max="300000" required value="15000"></label>
+<label>Цена литра, ₽<input name="price" type="number" min="0" max="1000" required value="62"></label>
+<button class="hot">Рассчитать →</button></form>
+<div class="bar"><b id="summary" role="status"></b><select id="sort" aria-label="Сортировка"><option value="total">По общей сумме</option><option value="annual">По затратам на топливо</option><option value="price">По цене машины</option></select></div>
+<div id="cards"></div><footer>Учебные данные и иллюстрации, созданные ИИ. Затраты на топливо округлены до рубля.</footer></main>
+<script src="/static/studio.js"></script></html>

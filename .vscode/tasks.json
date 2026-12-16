@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Flask",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "flask",
+        "--app",
+        "app",
+        "run",
+        "--port",
+        "5052"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "2. AI Orchestrator",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "orchestrator.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Tests",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "unittest",
+        "-v"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
+
+
